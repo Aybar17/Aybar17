@@ -12,11 +12,11 @@
 
 ### Sobre mí
 
-Estudio Ciencia de Datos e IA en la Universidad de Granada. Vengo de un año de DAW y de hacer las prácticas en Grupo Winecta, en Granada.
+Estudio Ciencia de Datos e Inteligencia Artificial en la Universidad de Granada. Vengo de un año de Desarrollo de Aplicaciones Web y de hacer las prácticas en Grupo Winecta, una empresa de transformación digital de Granada.
 
-Me tira más la parte de datos, automatización y lógica que el front. Ahora estoy con Python y R en clase, y sigo con [Mi grado](https://github.com/Aybar17/mi-grado-app), una app de estudio que hice y que es de código abierto.
+Me tira más la parte de datos, automatización y lógica que el front. Me gusta decidir qué se construye y por qué, coordinar al grupo y llevar las ideas hasta algo que la gente pueda usar.
 
-Estoy abierto a colaborar en proyectos y a prácticas en empresa.
+<img src="assets/sobre-mi.svg" width="100%" alt="Ahora: 1.º de Ciencia de Datos e IA, Python y R en la UGR, Mi grado en código abierto. Me interesa: análisis de datos, automatización, IA aplicada a productos reales. Busco: colaborar en proyectos, prácticas en empresa, equipos de los que aprender.">
 
 ### Tecnologías
 
@@ -30,10 +30,6 @@ Estoy abierto a colaborar en proyectos y a prácticas en empresa.
 
 ### Trayectoria
 
-| | | |
-|---|---|---|
-| 2026 – hoy | Grado en Ciencia de Datos e IA | Universidad de Granada |
-| 2026 | Prácticas de empresa (FCT) | Grupo Winecta, Granada |
-| 2025 – 2026 | Desarrollo de Aplicaciones Web | Escuela de Arte de Granada |
+<img src="assets/trayectoria.svg" width="100%" alt="Trayectoria: 2023 inglés B1 Cambridge; 2025 DAW en la Escuela de Arte de Granada y curso de IA en UDIA; 2026 prácticas en Grupo Winecta, Grado en Ciencia de Datos e IA en la Universidad de Granada y Mi grado en código abierto.">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5a5a5a,100:0b0b0b&height=100&section=footer" width="100%" alt="">

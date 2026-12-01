@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Ahora, me interesa y busco">
+<rect width="1000" height="250" rx="16" fill="#0b0b0b"/>
+<text x="44.0" y="62" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="13" fill="#5a5a5a">01</text>
+<text x="74.0" y="62" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#a0a0a0">AHORA</text>
+<line x1="44.0" y1="80" x2="84.0" y2="80" stroke="#f2f2f2" stroke-width="2"/>
+<text x="44.0" y="122" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#f2f2f2">1.º de Ciencia de Datos e IA</text>
+<text x="44.0" y="158" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#f2f2f2">Python y R en la UGR</text>
+<text x="44.0" y="194" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#f2f2f2">Mi grado, en código abierto</text>
+<line x1="333.3333333333333" y1="40" x2="333.3333333333333" y2="210" stroke="#2a2a2a"/>
+<text x="377.3333333333333" y="62" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="13" fill="#5a5a5a">02</text>
+<text x="407.3333333333333" y="62" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#a0a0a0">ME INTERESA</text>
+<line x1="377.3333333333333" y1="80" x2="417.3333333333333" y2="80" stroke="#f2f2f2" stroke-width="2"/>
+<text x="377.3333333333333" y="122" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#f2f2f2">Análisis de datos</text>
+<text x="377.3333333333333" y="158" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#f2f2f2">Automatización</text>
+<text x="377.3333333333333" y="194" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#f2f2f2">IA aplicada a productos reales</text>
+<line x1="666.6666666666666" y1="40" x2="666.6666666666666" y2="210" stroke="#2a2a2a"/>
+<text x="710.6666666666666" y="62" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="13" fill="#5a5a5a">03</text>
+<text x="740.6666666666666" y="62" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#a0a0a0">BUSCO</text>
+<line x1="710.6666666666666" y1="80" x2="750.6666666666666" y2="80" stroke="#f2f2f2" stroke-width="2"/>
+<text x="710.6666666666666" y="122" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#f2f2f2">Colaborar en proyectos</text>
+<text x="710.6666666666666" y="158" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#f2f2f2">Prácticas en empresa</text>
+<text x="710.6666666666666" y="194" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#f2f2f2">Equipos de los que aprender</text>
+</svg>
