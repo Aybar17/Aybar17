@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170" role="img" aria-label="StudyFlow">
+<rect x=".5" y=".5" width="419" height="169" rx="14" fill="#0f1f1a" stroke="#1f3d32"/>
+<rect x="0" y="0" width="5" height="170" rx="2" fill="#74e8ad"/>
+<text x="24" y="30" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.5" fill="#8fb3a5">WEB APP</text>
+<text x="24" y="54" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#eafff4">StudyFlow</text>
+<rect x="316.6" y="16" width="79.4" height="22" rx="11" fill="none" stroke="#f2c46d" stroke-opacity=".7"/>
+<text x="356.3" y="31" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" fill="#f2c46d">Prototipo</text>
+<text x="24" y="80" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8fb3a5">Organiza PDF por asignatura y tema, preparado para</text>
+<text x="24" y="99" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8fb3a5">generar resúmenes y preguntas tipo test con IA.</text>
+<rect x="24" y="134" width="38.4" height="22" rx="6" fill="#16302a"/>
+<text x="43.2" y="149" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" fill="#74e8ad">PHP</text>
+<rect x="68.4" y="134" width="65.6" height="22" rx="6" fill="#16302a"/>
+<text x="101.2" y="149" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" fill="#74e8ad">Symfony</text>
+<rect x="140.0" y="134" width="72.4" height="22" rx="6" fill="#16302a"/>
+<text x="176.2" y="149" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" fill="#74e8ad">Doctrine</text>
+<rect x="218.4" y="134" width="58.8" height="22" rx="6" fill="#16302a"/>
+<text x="247.8" y="149" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" fill="#74e8ad">Ollama</text>
+</svg>
