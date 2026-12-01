@@ -1,38 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-label="Trayectoria ascendente de 2023 a 2026">
-<rect width="1000" height="440" rx="16" fill="#0b0b0b"/>
-<text x="44" y="52" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#a0a0a0">TRAYECTORIA</text>
-<line x1="44" y1="66" x2="84" y2="66" stroke="#f2f2f2" stroke-width="2"/>
-<line x1="44" y1="330" x2="956" y2="330" stroke="#2a2a2a" stroke-dasharray="2 6"/>
-<line x1="44" y1="257" x2="956" y2="257" stroke="#2a2a2a" stroke-dasharray="2 6"/>
-<line x1="44" y1="183" x2="956" y2="183" stroke="#2a2a2a" stroke-dasharray="2 6"/>
-<line x1="44" y1="110" x2="956" y2="110" stroke="#2a2a2a" stroke-dasharray="2 6"/>
-<path d="M70,330 H214 V286 H358 V242 H502 V198 H646 V154 H790 V110" fill="none" stroke="#f2f2f2" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M790,110 H860 V70" fill="none" stroke="#a0a0a0" stroke-width="2" stroke-dasharray="5 6"/>
-<path d="M852,78 L860,64 L868,78" fill="none" stroke="#a0a0a0" stroke-width="2"/>
-<text x="882" y="74" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#a0a0a0">Lo siguiente</text>
-<circle cx="70" cy="330" r="7" fill="#0b0b0b" stroke="#f2f2f2" stroke-width="2.5"/>
-<text x="86" y="358" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#5a5a5a">2023</text>
-<text x="86" y="378" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f2f2f2">Inglés B1</text>
-<text x="86" y="395" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#a0a0a0">Cambridge Preliminary</text>
-<circle cx="214" cy="286" r="7" fill="#0b0b0b" stroke="#f2f2f2" stroke-width="2.5"/>
-<text x="230" y="314" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#5a5a5a">2025</text>
-<text x="230" y="334" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f2f2f2">DAW</text>
-<text x="230" y="351" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#a0a0a0">Escuela de Arte de Granada</text>
-<circle cx="358" cy="242" r="7" fill="#0b0b0b" stroke="#f2f2f2" stroke-width="2.5"/>
-<text x="374" y="270" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#5a5a5a">2025</text>
-<text x="374" y="290" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f2f2f2">Curso de IA</text>
-<text x="374" y="307" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#a0a0a0">UDIA</text>
-<circle cx="502" cy="198" r="7" fill="#0b0b0b" stroke="#f2f2f2" stroke-width="2.5"/>
-<text x="518" y="226" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#5a5a5a">2026</text>
-<text x="518" y="246" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f2f2f2">Prácticas de empresa</text>
-<text x="518" y="263" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#a0a0a0">Grupo Winecta, Granada</text>
-<circle cx="646" cy="154" r="7" fill="#0b0b0b" stroke="#f2f2f2" stroke-width="2.5"/>
-<text x="662" y="182" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#5a5a5a">2026</text>
-<text x="662" y="202" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f2f2f2">Ciencia de Datos e IA</text>
-<text x="662" y="219" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#a0a0a0">Universidad de Granada</text>
-<circle cx="790" cy="110" r="7" fill="#0b0b0b" stroke="#f2f2f2" stroke-width="2.5"/>
-<circle cx="790" cy="110" r="3" fill="#f2f2f2"/>
-<text x="806" y="138" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#5a5a5a">2026</text>
-<text x="806" y="158" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f2f2f2">Mi grado</text>
-<text x="806" y="175" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#a0a0a0">Proyecto de código abierto</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-label="Trayectoria ascendente de 2023 a 2026">
+<rect width="1000" height="400" rx="16" fill="#0b0b0b"/>
+<line x1="44" y1="290" x2="956" y2="290" stroke="#2a2a2a" stroke-dasharray="2 6"/>
+<line x1="44" y1="217" x2="956" y2="217" stroke="#2a2a2a" stroke-dasharray="2 6"/>
+<line x1="44" y1="143" x2="956" y2="143" stroke="#2a2a2a" stroke-dasharray="2 6"/>
+<line x1="44" y1="70" x2="956" y2="70" stroke="#2a2a2a" stroke-dasharray="2 6"/>
+<path d="M70,290 H214 V246 H358 V202 H502 V158 H646 V114 H790 V70" fill="none" stroke="#f2f2f2" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M790,70 H860 V30" fill="none" stroke="#a0a0a0" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M852,38 L860,24 L868,38" fill="none" stroke="#a0a0a0" stroke-width="2"/>
+<text x="882" y="34" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#a0a0a0">Lo siguiente</text>
+<circle cx="70" cy="290" r="7" fill="#0b0b0b" stroke="#f2f2f2" stroke-width="2.5"/>
+<text x="86" y="318" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#5a5a5a">2023</text>
+<text x="86" y="338" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f2f2f2">Inglés B1</text>
+<text x="86" y="355" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#a0a0a0">Cambridge Preliminary</text>
+<circle cx="214" cy="246" r="7" fill="#0b0b0b" stroke="#f2f2f2" stroke-width="2.5"/>
+<text x="230" y="274" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#5a5a5a">2025</text>
+<text x="230" y="294" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f2f2f2">DAW</text>
+<text x="230" y="311" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#a0a0a0">Escuela de Arte de Granada</text>
+<circle cx="358" cy="202" r="7" fill="#0b0b0b" stroke="#f2f2f2" stroke-width="2.5"/>
+<text x="374" y="230" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#5a5a5a">2025</text>
+<text x="374" y="250" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f2f2f2">Curso de IA</text>
+<text x="374" y="267" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#a0a0a0">UDIA</text>
+<circle cx="502" cy="158" r="7" fill="#0b0b0b" stroke="#f2f2f2" stroke-width="2.5"/>
+<text x="518" y="186" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#5a5a5a">2026</text>
+<text x="518" y="206" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f2f2f2">Prácticas de empresa</text>
+<text x="518" y="223" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#a0a0a0">Grupo Winecta, Granada</text>
+<circle cx="646" cy="114" r="7" fill="#0b0b0b" stroke="#f2f2f2" stroke-width="2.5"/>
+<text x="662" y="142" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#5a5a5a">2026</text>
+<text x="662" y="162" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f2f2f2">Ciencia de Datos e IA</text>
+<text x="662" y="179" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#a0a0a0">Universidad de Granada</text>
+<circle cx="790" cy="70" r="7" fill="#0b0b0b" stroke="#f2f2f2" stroke-width="2.5"/>
+<circle cx="790" cy="70" r="3" fill="#f2f2f2"/>
+<text x="806" y="98" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="12" fill="#5a5a5a">2026</text>
+<text x="806" y="118" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f2f2f2">Mi grado</text>
+<text x="806" y="135" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#a0a0a0">Proyecto de código abierto</text>
 </svg>
