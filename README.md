@@ -24,14 +24,15 @@ Me tira más la parte de datos, automatización y lógica que el front. Me gusta
 
 ### Formación y experiencia
 
-<img src="assets/trayectoria.svg" width="100%" alt="Formación y experiencia: 2023 inglés B1 Cambridge; 2025 DAW en la Escuela de Arte de Granada y curso de IA en UDIA; 2026 prácticas en Grupo Winecta y Grado en Ciencia de Datos e IA en la Universidad de Granada.">
+<img src="assets/formacion-experiencia.svg" width="100%" alt="Formación y experiencia: 2023 inglés B1 Cambridge; 2025 DAW en la Escuela de Arte de Granada y curso de IA en UDIA; 2026 prácticas en Grupo Winecta y Grado en Ciencia de Datos e IA en la Universidad de Granada.">
 
 ### Proyectos
 
-| | Proyecto | Qué es | Tecnologías |
-|---|---|---|---|
-| 2026 | **[Mi grado](https://github.com/Aybar17/mi-grado-app)** | Cuaderno de estudio para planificar, registrar lo que intentas y retomar. Código abierto. [Probar la web](https://aybar17.github.io/mi-grado-app/app/) | Python · JavaScript |
-| 2026 | **[StudyFlow](https://github.com/Aybar17/StudyFlow)** | Prototipo para organizar apuntes en PDF por asignatura y tema. | PHP · Symfony |
-| 2025–26 | **[Juego en Java](https://github.com/Aybar17/JAVA-First-project-Vinland-Saga)** | Mi primer proyecto: un juego de decisiones por consola. | Java |
+<p>
+  <a href="https://github.com/Aybar17/mi-grado-app"><img src="assets/proyecto-mi-grado.svg" width="49%" alt="Mi grado (2026): cuaderno de estudio de código abierto. Python, JavaScript, GitHub Actions."></a>
+  <a href="https://github.com/Aybar17/StudyFlow"><img src="assets/proyecto-studyflow.svg" width="49%" alt="StudyFlow (2026): prototipo para organizar apuntes en PDF y preparar resúmenes y tests con IA. PHP, Symfony, Ollama."></a>
+</p>
+
+[Probar Mi grado en el navegador](https://aybar17.github.io/mi-grado-app/app/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5a5a5a,100:0b0b0b&height=100&section=footer" width="100%" alt="">
