@@ -22,14 +22,16 @@ Me tira más la parte de datos, automatización y lógica que el front. Me gusta
 
 <img src="https://skillicons.dev/icons?i=python,r,docker,git,github,githubactions,java,php,symfony,js,html,css,mysql,vscode,figma,obsidian&perline=8&theme=dark" alt="Python, R, Docker, Git, GitHub, GitHub Actions, Java, PHP, Symfony, JavaScript, HTML, CSS, MySQL, VS Code, Figma, Obsidian">
 
+### Formación y experiencia
+
+<img src="assets/trayectoria.svg" width="100%" alt="Formación y experiencia: 2023 inglés B1 Cambridge; 2025 DAW en la Escuela de Arte de Granada y curso de IA en UDIA; 2026 prácticas en Grupo Winecta y Grado en Ciencia de Datos e IA en la Universidad de Granada.">
+
 ### Proyectos
 
-- **[Mi grado](https://github.com/Aybar17/mi-grado-app)** — cuaderno de estudio para planificar, registrar lo que intentas y retomar. Python y JavaScript. [Probar la web](https://aybar17.github.io/mi-grado-app/app/)
-- **[StudyFlow](https://github.com/Aybar17/StudyFlow)** — prototipo en Symfony para organizar apuntes en PDF por asignatura y tema.
-- **[Juego en Java](https://github.com/Aybar17/JAVA-First-project-Vinland-Saga)** — mi primer proyecto: un juego de decisiones por consola.
-
-### Trayectoria
-
-<img src="assets/trayectoria.svg" width="100%" alt="Trayectoria: 2023 inglés B1 Cambridge; 2025 DAW en la Escuela de Arte de Granada y curso de IA en UDIA; 2026 prácticas en Grupo Winecta, Grado en Ciencia de Datos e IA en la Universidad de Granada y Mi grado en código abierto.">
+| | Proyecto | Qué es | Tecnologías |
+|---|---|---|---|
+| 2026 | **[Mi grado](https://github.com/Aybar17/mi-grado-app)** | Cuaderno de estudio para planificar, registrar lo que intentas y retomar. Código abierto. [Probar la web](https://aybar17.github.io/mi-grado-app/app/) | Python · JavaScript |
+| 2026 | **[StudyFlow](https://github.com/Aybar17/StudyFlow)** | Prototipo para organizar apuntes en PDF por asignatura y tema. | PHP · Symfony |
+| 2025 | **[Juego en Java](https://github.com/Aybar17/JAVA-First-project-Vinland-Saga)** | Mi primer proyecto: un juego de decisiones por consola. | Java |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5a5a5a,100:0b0b0b&height=100&section=footer" width="100%" alt="">
