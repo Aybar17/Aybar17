@@ -30,9 +30,9 @@ Me tira más la parte de datos, automatización y lógica que el front. Me gusta
 
 <p>
   <a href="https://github.com/Aybar17/mi-grado-app"><img src="assets/proyecto-mi-grado.svg" width="49%" alt="Mi grado (2026): cuaderno de estudio de código abierto. Python, JavaScript, GitHub Actions."></a>
-  <a href="https://github.com/Aybar17/StudyFlow"><img src="assets/proyecto-studyflow.svg" width="49%" alt="StudyFlow (2026): prototipo para organizar apuntes en PDF y preparar resúmenes y tests con IA. PHP, Symfony, Ollama."></a>
+  <a href="https://github.com/Aybar17/StudyFlow"><img src="assets/proyecto-studyflow-web.svg" width="49%" alt="StudyFlow (2026): sube tus PDF, saca un resumen y practica con preguntas tipo test en el navegador. JavaScript, pdf.js, Symfony."></a>
 </p>
 
-[Probar Mi grado en el navegador](https://aybar17.github.io/mi-grado-app/app/)
+Pruébalos en el navegador: [Mi grado](https://aybar17.github.io/mi-grado-app/app/) · [StudyFlow](https://aybar17.github.io/StudyFlow/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5a5a5a,100:0b0b0b&height=100&section=footer" width="100%" alt="">
