@@ -31,6 +31,7 @@ Me tira más la parte de datos, automatización y lógica que el front. Me gusta
 <p>
   <a href="https://github.com/Aybar17/mi-grado-app"><img src="assets/proyecto-mi-grado.svg" width="49%" alt="Mi grado (2026): cuaderno de estudio de código abierto. Python, JavaScript, GitHub Actions."></a>
   <a href="https://github.com/Aybar17/StudyFlow"><img src="assets/proyecto-studyflow-web.svg" width="49%" alt="StudyFlow (2026): sube tus PDF, saca un resumen y practica con preguntas tipo test en el navegador. JavaScript, pdf.js, Symfony."></a>
+  <a href="https://github.com/Aybar17/minicomputador-logisim"><img src="assets/proyecto-minicomputador.svg" width="49%" alt="Minicomputador (2026): procesador de 8 bits hecho desde cero en Logisim, de las puertas lógicas a ejecutar un programa."></a>
 </p>
 
 Pruébalos en el navegador: [Mi grado](https://aybar17.github.io/mi-grado-app/app/) · [StudyFlow](https://aybar17.github.io/StudyFlow/)
